@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard | Digital Marketing</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<header class="navbar">
+<h1>📊 Dashboard Marketing</h1>
+<button onclick="logout()">Logout</button>
+</header>
+
+
+<section class="upload">
+<h2>Tambah Produk Digital</h2>
+<input type="text" id="nama" placeholder="Nama Produk">
+<input type="number" id="harga" placeholder="Harga Produk">
+<textarea id="deskripsi" placeholder="Deskripsi Produk"></textarea>
+<input type="file" id="gambar">
+<button onclick="tambahProduk()">Upload Produk</button>
+</section>
+
+
+<section class="produk" id="listProduk">
+<h2>Daftar Produk</h2>
+</section>
+
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
